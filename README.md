@@ -4,8 +4,6 @@ Ask questions about company documents and get answers with exact sources, while 
 
 A RAG (retrieval-augmented generation) application built with FastAPI, ChromaDB, LangChain, Google Gemini and React.
 
-![Landing page](docs/screenshots/landing.png)
-
 ## The problem
 
 Company knowledge is spread across HR policies, IT guides and finance rules. Employees waste time searching, and a plain chatbot over all documents would leak confidential files (such as salary bands) to the wrong people. This project answers questions in plain English, shows the exact passage behind every answer, and enforces access rules on the server before the AI ever sees a document.
@@ -19,15 +17,6 @@ Company knowledge is spread across HR policies, IT guides and finance rules. Emp
 - **Multi-format ingestion.** PDF, DOCX and TXT are loaded, chunked and embedded on upload. Re-uploading the same file updates it instead of duplicating it.
 - **Library and history.** Browse and delete documents by department; every question is saved and scoped by role.
 
-## Screenshots
-
-| Ask with sources | Same question, different role |
-|---|---|
-| ![Ask](docs/screenshots/ask.png) | ![No access](docs/screenshots/no-access.png) |
-
-| Document library | History |
-|---|---|
-| ![Library](docs/screenshots/library.png) | ![History](docs/screenshots/history.png) |
 
 ## How it works
 
@@ -112,7 +101,7 @@ Interactive docs are served at `/docs` when the backend is running.
 You need Python 3.10+, Node 18+ and a [Google AI Studio](https://aistudio.google.com) API key.
 
 ```bash
-git clone https://github.com/<your-username>/enterprise-document-assistant.git
+git clone https://github.com/yogeswar-reddy01/enterprise-rag-document-assistant.git
 cd enterprise-document-assistant
 
 python -m venv .venv
@@ -138,7 +127,7 @@ Open http://localhost:5173. The API runs on http://127.0.0.1:8000.
 | Variable | Default | Purpose |
 |---|---|---|
 | `GOOGLE_API_KEY` | none | Required |
-| `LLM_MODEL` | `gemini-2.5-flash` | Set this to any Gemini model your key can access |
+| `LLM_MODEL` | `gemini-3.5-flash-lite` | Set this to any Gemini model your key can access |
 | `EMBEDDING_MODEL` | `models/gemini-embedding-001` | Embedding model |
 
 ## Try it in two minutes
@@ -176,7 +165,7 @@ More prompts and expected results are in [`samples/TEST_PROMPTS.md`](samples/TES
 
 The backend runs on Render and the frontend on Vercel. Step-by-step instructions, environment variables and free-tier notes are in [DEPLOYMENT.md](DEPLOYMENT.md).
 
-Live demo: `https://<your-app>.vercel.app` (the free backend sleeps when idle, so the first request can take about a minute).
+Live demo: `https://enterprise-rag-document-assistant.vercel.app/` (the free backend sleeps when idle, so the first request can take about a minute).
 
 ## Limitations and next steps
 
