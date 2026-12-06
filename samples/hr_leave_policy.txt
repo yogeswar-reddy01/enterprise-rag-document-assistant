@@ -1,0 +1,21 @@
+Acme Corp - Leave Policy (HR)
+
+1. Annual leave
+All full-time employees receive 24 days of paid annual leave per calendar year. Up to 10 unused days can be carried forward to the next year. Carried-forward days expire on 31 March.
+
+2. Sick leave
+Employees receive 12 days of paid sick leave per year. A medical certificate is required for sick leave longer than 2 consecutive days.
+
+3. Maternity and paternity leave
+Maternity leave is 26 weeks of paid leave. Paternity leave is 10 working days, to be taken within 6 months of the child's birth.
+
+4. How to apply for leave
+1. Log in to the HR portal at hr.acme-corp.example.
+2. Click "Apply Leave" on the home page.
+3. Select the leave type and the start and end dates.
+4. Add a short reason and click Submit.
+5. Your manager approves or rejects the request within 2 working days. You receive an email either way.
+Leave longer than 3 days must be applied at least 7 days in advance.
+
+5. Contact
+Questions about leave go to the HR helpdesk at hr-help@acme-corp.example.

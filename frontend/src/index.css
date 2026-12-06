@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Source Serif 4", ui-serif, Georgia, serif;
+  --color-ink: #16213a;
+  --color-paper: #f5f6f8;
+  --color-accent: #0f6e6e;
+}
+
+body {
+  @apply bg-paper font-sans text-ink antialiased dark:bg-slate-950 dark:text-slate-100;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.landing-grid {
+  background-image: radial-gradient(circle, rgb(148 163 184 / 0.34) 1px, transparent 1px);
+  background-size: 20px 20px;
+  background-position: center;
+}
+
+.dark .landing-grid {
+  background-image: radial-gradient(circle, rgb(71 85 105 / 0.5) 1px, transparent 1px);
+}
+
+.landing-glow {
+  background: radial-gradient(circle at 18% 48%, rgb(20 184 166 / 0.14), transparent 32%);
+}
+
+.dark .landing-glow {
+  background: radial-gradient(circle at 18% 48%, rgb(20 184 166 / 0.12), transparent 34%);
+}
+
+.landing-file-card {
+  animation: landing-float 7s ease-in-out infinite;
+}
+
+.landing-file-card-delay {
+  animation-delay: -2.5s;
+}
+
+.landing-file-card-slow {
+  animation-duration: 9s;
+  animation-delay: -5s;
+}
+
+@keyframes landing-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .landing-file-card {
+    animation: none;
+  }
+}

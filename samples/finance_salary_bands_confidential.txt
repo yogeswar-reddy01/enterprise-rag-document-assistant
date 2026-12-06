@@ -1,0 +1,10 @@
+Acme Corp - Salary Bands (CONFIDENTIAL - Finance only)
+
+Annual fixed compensation by band, effective April 2026:
+- Band L3 (Engineer): Rs. 8 lakh to Rs. 12 lakh
+- Band L4 (Senior Engineer): Rs. 12 lakh to Rs. 18 lakh
+- Band L5 (Staff Engineer): Rs. 18 lakh to Rs. 28 lakh
+- Band L6 (Principal Engineer): Rs. 28 lakh to Rs. 40 lakh
+
+Annual bonus target is 10 percent of fixed compensation for L3 and L4, and 15 percent for L5 and above.
+This document must not be shared outside the Finance department.

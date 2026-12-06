@@ -1,0 +1,10 @@
+.env
+.venv/
+chroma_db/
+app.db
+*.db
+*.sqlite3
+*.zip
+node_modules/
+dist/
+__pycache__/

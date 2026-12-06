@@ -1,0 +1,19 @@
+Acme Corp - Expense Reimbursement Policy (Finance)
+
+Eligible expenses
+Business travel, client meals, accommodation on approved trips, and work-related software are reimbursable. Personal expenses are not.
+
+Limits
+- Meals: up to Rs. 1,500 per person per day while travelling.
+- Domestic hotel stays: up to Rs. 6,000 per night.
+- Receipts are mandatory for any single expense above Rs. 500.
+
+How to submit an expense claim
+1. Collect all receipts and scan or photograph them.
+2. Log in to the Finance portal at fin.acme-corp.example and choose "New Claim".
+3. Enter each expense with its date, category and amount, and attach the receipt.
+4. Submit the claim for your manager's approval.
+5. Finance reviews approved claims and pays them into your salary account within 7 working days.
+
+Deadline
+Claims must be submitted within 30 days of the expense date. Claims submitted later than 30 days are rejected unless the Finance Controller approves an exception.

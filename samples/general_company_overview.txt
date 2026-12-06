@@ -1,0 +1,14 @@
+Acme Corp - Company Overview and Office Information (General)
+
+Acme Corp is a software company with its headquarters in Hyderabad and a second office in Pune.
+
+Working hours
+Core working hours are 9:30 AM to 6:30 PM, Monday to Friday. Staff follow a hybrid model: at least 3 days per week in the office, on Tuesday, Wednesday and Thursday.
+
+Office facilities
+The cafeteria on the 2nd floor is open from 8:00 AM to 8:00 PM. Free parking is available for employees in the basement. Visitors must register at the front desk on the ground floor.
+
+Who to contact
+- IT helpdesk: extension 4400
+- HR helpdesk: hr-help@acme-corp.example
+- Facilities and security: extension 4100

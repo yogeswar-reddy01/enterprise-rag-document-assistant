@@ -1,0 +1,10 @@
+Acme Corp - Office Holiday Calendar 2026 (sample, applies to all employees)
+
+- 26 January 2026 (Monday): Republic Day
+- 4 March 2026 (Wednesday): Holi
+- 15 August 2026 (Saturday): Independence Day
+- 2 October 2026 (Friday): Gandhi Jayanti
+- 8 November 2026 (Sunday): Diwali
+- 25 December 2026 (Friday): Christmas Day
+
+Employees also get 2 optional holidays per year, chosen from the regional list on the HR portal.

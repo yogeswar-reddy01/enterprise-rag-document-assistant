@@ -1,0 +1,16 @@
+Acme Corp - VPN Setup Guide (IT)
+
+The company VPN is required to reach internal tools when working from home or travelling.
+
+How to set up the VPN on a laptop:
+1. Download the "AcmeConnect" VPN client from the IT software portal at software.acme-corp.example.
+2. Install the client and restart your laptop.
+3. Open AcmeConnect and sign in with your work email address.
+4. Approve the sign-in request in the Microsoft Authenticator app (multi-factor authentication is mandatory).
+5. Choose the server "Corp-India" for staff in India, or "Corp-Global" for all other locations.
+6. Click Connect. The status turns green when you are connected.
+
+Troubleshooting
+- Error 809: disable any other VPN software and try again.
+- If the client says "certificate expired", contact the IT helpdesk on extension 4400.
+- The VPN disconnects automatically after 12 hours. Reconnect to continue.
